@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-20T10:07:00.366Z",
+  "generatedAt": "2026-12-21T11:47:23.648Z",
   "stores": {
     "ah": {
-      "ok": true,
-      "count": 1024
+      "ok": false,
+      "count": 1024,
+      "error": "https://api.ah.nl/mobile-auth/v1/auth/token/anonymous → HTTP 503"
     },
     "jumbo": {
       "ok": false,
